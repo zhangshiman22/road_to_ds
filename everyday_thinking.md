@@ -16,3 +16,17 @@
 5. 在看公司业务或者代码的时候，要站在生产者的角度去思考问题：为什么做这个，怎么实现，以及如何优化。而不是总是站在用户角度去思考，怎么使用产品或者评价产品。
 6. 目前自己最大的问题就还是不懂，所以无法提出问题。
 7. 如何评价模型的evaluation？ 要考虑它的hardware，是否已经用到它的limit，这会影响到evaluation的fairness
+
+# Dec 7
+## Dental Assistance:
+1. SJCC的项目获得了两个重要机构的认可：
+- CODA：Commission on Dental Accreditation，牙科教育认证委员会。
+- DBC：Dental Board of California，加州牙科委员会
+DBC的认可可以免工作满 15 个月、累计 1,280 小时，才能申请 RDA 考试。上完课可以直接申考 RDA
+2. 这个项目学费：1500-2000刀
+3. 这个项目包含实习和实践操作，on-site 5天，一周时间3h
+4. 现行课需要BLS certificate，大概要8h，包含线上和线下操作，大概90刀，https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training?utm_source=chatgpt.com
+5. 这个项目综合下来适合我转h4的时候读
+
+# Dec 8
+1.
