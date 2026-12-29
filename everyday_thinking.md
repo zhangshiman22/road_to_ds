@@ -38,5 +38,18 @@ DBC的认可可以免工作满 15 个月、累计 1,280 小时，才能申请 RD
 4. 现行课需要BLS certificate，大概要8h，包含线上和线下操作，大概90刀，https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training?utm_source=chatgpt.com
 5. 这个项目综合下来适合我转h4的时候读
 
-# Dec 8
-1.
+# Dec 25
+1. 要优化每个板块的加载速度，比如连接数据库，改变type(float64 -> float32),该用polars，rust（pyo3），不用python。
+2. 板块太过冗长，应该设计是从浅到深的延长
+3. 美股数据来源，如果是分红数据，yfinance（雅虎）会更齐全，其他数据有些全有些不全
+4. 无法保存当前看板的设置，每次重新登入都会重置
+5. 优化自有收藏界面
+6. 公司对比板块不够简洁明了，因子回撤同理
+7. ah溢价率策略
+8. 选股器无法通过筛选选到股票，需要进一步优化
+9. 时间窗口切换，有些公司用pb
+
+
+# Dec 28
+1. http,tcp,ip都是分层协议，原子性automatic，tcp是保证信息不会丢失且能传送到指定服务器，ip只是服务器的位置，而ip里也有很多portal，每个portal就是一个进程
+2. connection reuse是增加加载速度的一个办法之一，通过connection pooling减少handshake的步骤，从而减少加载时间
